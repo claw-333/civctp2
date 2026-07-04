@@ -146,7 +146,7 @@ Pixel16 *tileutils_TGA2mem(char *filename, uint16 *width, uint16 *height)
 		return NULL;
 	}
 
-	Pixel16 *   buffer = new Pixel16[w * h];
+	Pixel16 *   buffer = new Pixel16[w * h * 2];
 	Load_TGA_File(filename, (uint8 *)buffer, (int)w*sizeof(Pixel16), w, h, NULL, FALSE);
 
 	*width = (uint16)w;
